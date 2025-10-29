@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="gm" x1="0" x2="1">
+      <stop offset="0" stop-color="#0a2966"/>
+      <stop offset="1" stop-color="#1f73ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#gm)"/>
+  <text x="40" y="360" font-size="40" fill="white" font-family="Arial, Helvetica, sans-serif" opacity="0.9">Men</text>
+</svg>
+
